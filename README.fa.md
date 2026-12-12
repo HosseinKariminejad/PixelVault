@@ -1,9 +1,6 @@
-```markdown
 <div dir="rtl">
 
-🌐 **زبان:** [English](./README.md) | فارسی
-
-<div align="center">
+🌐 **زبان:** [English](./README.md) | **فارسی**
 
 # PixelVault
 
@@ -13,11 +10,6 @@
 ![PyQt5](https://img.shields.io/badge/GUI-PyQt5-41CD52?style=flat-square)
 ![Security](https://img.shields.io/badge/Crypto-Fernet%20%2B%20PBKDF2-0EA5E9?style=flat-square)
 ![Output](https://img.shields.io/badge/Format-Lossless%20PNG-6366F1?style=flat-square)
-
-<!-- اختیاری: می‌توانید یک اسکرین‌شات تمیز از برنامه اینجا قرار دهید -->
-<!-- <img src="./assets/preview.png" alt="پیش‌نمایش PixelVault" width="820" /> -->
-
-</div>
 
 ---
 
